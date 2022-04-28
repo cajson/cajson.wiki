@@ -18,17 +18,23 @@ name2:value2
 
 x=1
 y=2
-z=x+y
+z=x+y // the value of last statement will be returned 
 }
 ```
 
 ## function
 
+A function has no more than one parameter, multiple parameters not allowed.
+
+However, you may use map to pass multiple parameters.
+
 ```
-fn (name) {
-x:1
-y:2
-z=x+y
-...
+fn df({n?fn, x?float, h?float=0.001}) {
+  dy = f(x+h)-f(x)
+  return dy/dx
 }
+
+print('df(x^2, 2)='+df(fn(x){x*x}, 2))
 ```
+
+
