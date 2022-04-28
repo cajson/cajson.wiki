@@ -97,7 +97,7 @@ run
 inner: x=4
 inner: y=5
 inner: z=5
-inner: x=3
-inner: y=5
-inner: z=undefined
+outer: x=3
+outer: y=5
+outer: z=undefined
 ```
