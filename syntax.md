@@ -28,13 +28,25 @@ A function has no more than one parameter, multiple parameters not allowed.
 
 However, you may use map to pass multiple parameters.
 
+Weak typed
+
 ```
-fn df({n?fn, x?float, h?float=0.001}) {
+fn df({n, x, h=0.001}) {
   dy = f(x+h)-f(x)
   return dy/dx
 }
 
 print('df(x^2, 2)='+df(fn(x){x*x}, 2))
 ```
+
+Strong typed
+
+```
+fn df({n?fn, x?float, h?float=0.001}) {
+  dy = f(x+h)-f(x)
+  return dy/dx
+}
+```
+
 
 
