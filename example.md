@@ -10,7 +10,7 @@ print('Hello World!')
 
 ```cajson
 
-main = fn () {
+main = fn() {
   print('Hello World!')
 }
 
@@ -18,4 +18,16 @@ main()
 ```
 
 ## Loop
+
+```cajson
+sum = fn(n) {
+  i=1
+  s=0
+  while (i<10) {
+    s = s + i
+  }
+  reurn s
+}
+```
+
 
