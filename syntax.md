@@ -71,5 +71,33 @@ fn df({n?fn, x?float, h?float=0.001}) {
 }
 ```
 
+## scope
 
+```
+{
+  x=3
+  y=5
+  {
+     x=4
+     z=y
+     print('inner: x='+x)
+     print('inner: y='+y)
+     print('inner: z='+z)
+  }
+  print('outer: x='+x)
+  print('outer: y='+y)
+  print('outer: z='+z)
+}
 
+```
+
+run
+
+```
+inner: x=4
+inner: y=5
+inner: z=5
+inner: x=3
+inner: y=5
+inner: z=undefined
+```
