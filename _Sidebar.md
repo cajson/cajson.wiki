@@ -1,5 +1,6 @@
 # Cajson
 
+* [Home](Home)
 * [About](about)
 * [Download](download)
 * [Documentation](doc)
