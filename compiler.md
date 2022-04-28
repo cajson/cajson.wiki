@@ -12,3 +12,5 @@ $ llvm-as < sample.ll | llc               // will output  execution file ./sampl
 ## reference
 
 * https://llvm.org/docs/GarbageCollection.html
+* https://www.baeldung.com/jvm-epsilon-gc-garbage-collector
+
