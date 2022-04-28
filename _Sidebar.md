@@ -1,7 +1,8 @@
 # Cajson
 
 * [Home](Home)
-* [About](about)
+* [Example](example)
+* [Syntax](syntax)
 
 <!--
 * [Download](download)
