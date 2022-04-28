@@ -9,7 +9,7 @@ name=value // can be reassign to another value in this block
 
 ## block & json
 
-Each block is a closure with (variable + binding)
+Each block is a closure (object) with (variable + binding)
 
 ```
 {
@@ -21,6 +21,16 @@ y=2
 z=x+y
 }
 ```
+
+## function
+
+```
+fn (name) {
+...
+}
+```
+
+
 
 
 
