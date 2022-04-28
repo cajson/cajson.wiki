@@ -7,6 +7,29 @@ name:value // cannot reassign to another value in this block
 name=value // can be reassign to another value in this block
 ```
 
+## local & global
+
+A variable started with @ is a global variable
+
+```
+@x = 5
+y = 3
+{
+   x = y
+   @x = x+y+2
+   print('x='+x)
+}
+
+print('@x='+x)
+```
+
+run
+
+```
+x=3
+@x=8
+```
+
 ## block & json
 
 Each block is a closure (object) with (variable + binding)
