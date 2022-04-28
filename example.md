@@ -26,8 +26,10 @@ sum = fn(n) {
   while (i<10) {
     s = s + i
   }
-  reurn s
+  return s
 }
+
+print('sum(10)='+sum(10))
 ```
 
 
