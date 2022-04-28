@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Example](example)
 * [Syntax](syntax)
+* [Compiler](compiler)
 
 <!--
 * [Download](download)
