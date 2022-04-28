@@ -13,5 +13,6 @@ $ llvm-as < sample.ll | llc               // will output  execution file ./sampl
 
 * https://llvm.org/docs/
     * https://llvm.org/docs/GarbageCollection.html
+* https://stackoverflow.com/questions/9148890/how-to-make-clang-compile-to-llvm-ir
 * https://www.baeldung.com/jvm-epsilon-gc-garbage-collector
 
