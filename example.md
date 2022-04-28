@@ -35,7 +35,7 @@ print('sum(10)='+sum(10))
 Strong typed
 
 ```cajson
-sum:fn(n:int):int {
+sum:fn(n?int)?int {
   i=1
   s=0
   while (i<10) {
@@ -79,8 +79,8 @@ Strong typed
 ```cajson
 e2c:{dog:'狗', cat:'貓', a:'一隻', the:'這隻', chase:'追', bite:'咬'}
 
-translate:fn(ewords:map<str,str>) {
-  cwords:list<str> = []
+translate:fn(ewords?map<str,str>) {
+  cwords?list<str> = []
   for (e in ewords) {
     cwords.push(ewords[e])
   }
