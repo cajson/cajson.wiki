@@ -36,7 +36,7 @@ print('sum(10)='+sum(10))
 
 ## mt.cj
 
-> $ cj sum.cj -o sum.js
+> $ cj mt.cj -o mt.js
 
 ```cj
 e2c:{dog:'狗', cat:'貓', a:'一隻', the:'這隻', chase:'追', bite:'咬'}
