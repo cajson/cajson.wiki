@@ -10,7 +10,7 @@ sum.cj
 sum:fn(n) {
   i=1
   s=0
-  while (i<10) {
+  while (i<=n) {
     s = s + i
   }
   return s
@@ -25,7 +25,7 @@ sum.js
 const sum=function(n) {
   i=1
   s=0
-  while (i<10) {
+  while (i<=n) {
     s = s + i
   }
   return s
