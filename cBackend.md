@@ -67,7 +67,7 @@ int sum(int n) {
   return s
 }
 
-print(sadd('sum(10)=', str(sum(10)))
+print(add(obj("sum(10)="), obj(sum(10)))
 ```
 
 
