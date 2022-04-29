@@ -5,11 +5,14 @@ Our Cajson compiler cj will compile *.cj into *.ll file for LLVM, and use the LL
 ## cj
 
 ```
-$ cj sample.cj -o samole.js  // output JavaScript
-$ deno run sample.js
+$ cj sample.cj -o samole.js   // output JavaScript
+$ deno run sample.js          // run sample.js
 
-$ cj sample.cj -o sample.c   // output C
-$ gcc sample.c -o sample     // compile sample.c into sample exe file 
+$ cj sample.cj -o sample.c    // output C
+$ gcc sample.c -o sample      // compile sample.c into sample exe file 
+
+$ cj sample.cj -o sample.dart // output dart
+$ dart run sample.dart        // run sample.dart
 
 $ cj sample.cj -o sample.ll  // output LLVM IR
 $ lli sample.ll              // run LLVM IR
