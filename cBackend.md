@@ -28,9 +28,9 @@ obj_t sum(obj_t n) {
   obj_t i=obj(1);
   obj_t s=obj(0);
   while (i<=n) {
-    s = s.add(i)
+    s = s.add(i);
   }
-  return s
+  return s;
 }
 
 print(add(obj('sum(10)='), sum(10)))
@@ -58,16 +58,18 @@ print('sum(10)='+sum(10))
 sum_t.c
 
 ```cj
+#include <cajson.h>
+
 int sum(int n) {
-  int i=1
-  int s=0
+  int i=1;
+  int s=0;
   while (i<=n) {
-    s = s + i
+    s = s + i;
   }
-  return s
+  return s;
 }
 
-print(add(obj("sum(10)="), obj(sum(10)))
+print(add(obj("sum(10)="), obj(sum(10)));
 ```
 
 
