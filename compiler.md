@@ -1,4 +1,6 @@
 # Cajson Compiler
 
-* [cj frontend](cj)
-* [llvm backend](llvm)
+* [Frontend cj](cj)
+* [Backend JavaScript](jsBackend)
+* [Backend C](cBackend)
+* [Backend LLVM](llvm)
