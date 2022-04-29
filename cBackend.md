@@ -35,3 +35,40 @@ obj_t sum(obj_t n) {
 
 print(obj('sum(10)=').add(sum(10)))
 ```
+
+## sum_t.cj
+
+> cj sum_t.cj -o sum_t.c
+
+sum_t.cj
+
+```cj
+sum:fn(n?int)?int {
+  i=1
+  s=0
+  while (i<=n) {
+    s = s + i
+  }
+  return s
+}
+
+print('sum(10)='+sum(10))
+```
+
+sum_t.c
+
+```cj
+int sum(int n) {
+  int i=1
+  int s=0
+  while (i<=n) {
+    s = s + i
+  }
+  return s
+}
+
+print(sadd('sum(10)=', str(sum(10)))
+```
+
+
+
