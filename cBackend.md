@@ -33,7 +33,7 @@ obj_t sum(obj_t n) {
   return s
 }
 
-print(obj('sum(10)=').add(sum(10)))
+print(add(obj('sum(10)='), sum(10)))
 ```
 
 ## sum_t.cj
