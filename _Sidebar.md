@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Example](example)
 * [Syntax](syntax)
+* [EBNF](ebnf)
 * [Compiler](compiler)
 
 <!--
