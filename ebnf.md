@@ -13,7 +13,7 @@ stmt = while expr block          |
 
 expr = item (op2 expr)*
 
-item = Num | Str | function | array | block | ( expr ) | term
+item = Number | String | function | array | block | ( expr ) | term
 
 function = fn (params) block
 
@@ -23,7 +23,7 @@ args  = ( expr* )
 
 term =  Name ( [expr] | . Name | args )*
 
-Num = [0-9]*.[0-9]*
-
-Str = '...'
+Number : Integer | Float
+String : '...'
+Name   : Alphabet Sequence 
 ```
