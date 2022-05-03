@@ -79,7 +79,7 @@ Strong typed
 ```cajson
 e2c:{dog:'狗' cat:'貓' a:'一隻' the:'這隻' chase:'追' bite:'咬'}
 
-translate:fn(ewords:['']) {
+translate:fn(ewords=['']) {
   cwords = []
   for e in ewords {
     cwords.push(e2c[e])
