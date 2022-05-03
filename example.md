@@ -35,7 +35,7 @@ print('sum(10)='+sum(10))
 Strong typed
 
 ```cajson
-sum:fn(n:0) {
+sum:fn(n=0) {
   i=1
   s=0
   while (i<10) {
