@@ -5,27 +5,32 @@ stmts = stmt*
 
 block = { stmts }
 
-stmt = while expr block          | 
+stmt = while expr stmt           | 
        if expr stmt (else stmt)? |
-       for id in expr stmt       | 
-       return exp                |
+       for id (in|of) expr stmt  |
+       for id=expr to expr step expr stmt |
+       return expr               |
+       continue                  |
+       break                     |
        (id=)? expr
 
 expr = item (op2 expr)*
 
-item = Number | String | function | array | block | ( expr ) | term
+item = Num | Str | function | array | block | ( expr ) | term
 
 function = fn (params) block
 
-params = (id(=expr)?)*
+params = param*
+
+param = id (:expr)?
 
 array = [ expr* ]
 
 args  = ( expr* )
 
-term =  Name ( [expr] | . Name | args )*
+term =  id ( [expr] | . id | args )*
 
-Number : Integer | Float
-String : '...'
-Name   : Alphabet Sequence 
+num : integer | float
+str : '...'
+id  : [a-zA-Z_][a-zA-Z_0-9]*
 ```
